@@ -34,29 +34,29 @@ export const SCENARIOS = Object.freeze([
     startMin: 14 * 60,
     coldChainMaxMin: 120,
     vehicle: { capacityKg: 320, speedKmh: 30, serviceMin: 12 },
-    depot: { name: 'Volunteer depot', lat: 29.701, lon: -95.401 },
+    depot: { name: 'Volunteer depot', lat: 33.100, lon: -41.300 },
     donors: [
-      mkDonor('d-mkt-1', 'North Stall Row', 29.712, -95.392, 13 * 60 + 30, 15 * 60, [
+      mkDonor('d-mkt-1', 'North Stall Row', 33.070, -41.314, 13 * 60 + 30, 15 * 60, [
         mkLot('l-tomatoes', 'Heirloom tomatoes', 'produce', 38, 90, 60, { fiberG: 2 }),
         mkLot('l-greens', 'Cut salad greens', 'produce', 16, 60, 30, { tcs: true, fiberG: 3 }),
         mkLot('l-berries', 'Berry pints', 'produce', 9, 36, 20, { sugarG: 7, fiberG: 4 }),
       ]),
-      mkDonor('d-mkt-2', 'Bakery Tent', 29.698, -95.385, 13 * 60 + 45, 15 * 60 + 30, [
+      mkDonor('d-mkt-2', 'Bakery Tent', 33.046, -41.286, 13 * 60 + 45, 15 * 60 + 30, [
         mkLot('l-sourdough', 'Sourdough loaves', 'bakery', 22, 44, 72, { allergens: ['gluten'], fiberG: 2 }),
         mkLot('l-bagels', 'Bagel bags', 'bakery', 14, 40, 60, { allergens: ['gluten', 'sesame'] }),
       ]),
-      mkDonor('d-mkt-3', 'Hot Food Corner', 29.706, -95.412, 13 * 60 + 30, 14 * 60 + 45, [
+      mkDonor('d-mkt-3', 'Hot Food Corner', 33.070, -41.322, 13 * 60 + 30, 14 * 60 + 45, [
         mkLot('l-rice-trays', 'Rice and bean trays', 'prepared', 25, 50, 5, { tags: ['halal', 'vegetarian'], proteinG: 9, sodiumMg: 410 }),
         mkLot('l-chicken-wraps', 'Chicken wraps', 'prepared', 18, 36, 4, { tags: ['halal', 'meat'], proteinG: 14, sodiumMg: 520, allergens: ['gluten'] }),
       ]),
-      mkDonor('d-mkt-4', 'Dairy Cooler', 29.690, -95.398, 13 * 60 + 45, 15 * 60, [
+      mkDonor('d-mkt-4', 'Dairy Cooler', 33.080, -41.302, 13 * 60 + 45, 15 * 60, [
         mkLot('l-milk', 'Milk gallons', 'dairy', 30, 64, 96, { allergens: ['dairy'], proteinG: 8 }),
         mkLot('l-cheese', 'Cheese wedges', 'dairy', 11, 44, 120, { allergens: ['dairy'], proteinG: 7, sodiumMg: 350 }),
       ]),
     ],
     pantries: [
-      mkPantry('p-east', 'Eastside Community Fridge', 29.718, -95.376, 13 * 60, 17 * 60, 160),
-      mkPantry('p-west', 'Westgate Pantry', 29.688, -95.425, 13 * 60, 18 * 60, 200),
+      mkPantry('p-east', 'Eastside Community Fridge', 33.111, -41.347, 13 * 60, 17 * 60, 160),
+      mkPantry('p-west', 'Westgate Pantry', 33.095, -41.283, 13 * 60, 18 * 60, 200),
     ],
     households: [
       mkHousehold('h-rivera', 'Rivera household', 4, []),
@@ -73,22 +73,22 @@ export const SCENARIOS = Object.freeze([
     startMin: 15 * 60 + 30,
     coldChainMaxMin: 150,
     vehicle: { capacityKg: 240, speedKmh: 28, serviceMin: 10 },
-    depot: { name: 'Loading dock', lat: 29.662, lon: -95.447 },
+    depot: { name: 'Loading dock', lat: 34.000, lon: -42.400 },
     donors: [
-      mkDonor('d-caf-a', 'Cafeteria Line A', 29.668, -95.441, 15 * 60, 16 * 60 + 30, [
+      mkDonor('d-caf-a', 'Cafeteria Line A', 34.006, -42.417, 15 * 60, 16 * 60 + 30, [
         mkLot('l-pasta', 'Pasta bake pans', 'prepared', 34, 80, 30, { allergens: ['gluten', 'dairy'], tags: ['vegetarian'], proteinG: 11, sodiumMg: 540 }),
         mkLot('l-veg-cups', 'Vegetable cups', 'produce', 12, 48, 36, { tcs: true, fiberG: 3 }),
       ]),
-      mkDonor('d-caf-b', 'Cafeteria Line B', 29.656, -95.455, 15 * 60, 16 * 60 + 15, [
+      mkDonor('d-caf-b', 'Cafeteria Line B', 34.042, -42.386, 15 * 60, 16 * 60 + 15, [
         mkLot('l-milk-caf', 'Sealed milk cartons', 'dairy', 26, 96, 110, { allergens: ['dairy'], proteinG: 8 }),
         mkLot('l-rolls', 'Dinner rolls', 'bakery', 16, 64, 70, { allergens: ['gluten'] }),
         mkLot('l-fruit', 'Whole apples and oranges', 'produce', 20, 80, 96, { fiberG: 3 }),
       ]),
     ],
     pantries: [
-      mkPantry('p-youth', 'Youth Center Supper Club', 29.674, -95.432, 15 * 60 + 30, 19 * 60, 90),
-      mkPantry('p-senior', 'Senior Hall Kitchen', 29.648, -95.462, 15 * 60 + 30, 18 * 60 + 30, 80),
-      mkPantry('p-faith', 'Community Hall Fridge', 29.670, -95.470, 16 * 60, 20 * 60, 120),
+      mkPantry('p-youth', 'Youth Center Supper Club', 34.056, -42.415, 15 * 60 + 30, 19 * 60, 90),
+      mkPantry('p-senior', 'Senior Hall Kitchen', 33.969, -42.434, 15 * 60 + 30, 18 * 60 + 30, 80),
+      mkPantry('p-faith', 'Community Hall Fridge', 34.018, -42.398, 16 * 60, 20 * 60, 120),
     ],
     households: [
       mkHousehold('h-supp-1', 'Supper club table 1', 6, []),
@@ -105,26 +105,26 @@ export const SCENARIOS = Object.freeze([
     startMin: 9 * 60,
     coldChainMaxMin: 75,
     vehicle: { capacityKg: 380, speedKmh: 34, serviceMin: 8 },
-    depot: { name: 'Relief staging lot', lat: 29.735, lon: -95.355 },
+    depot: { name: 'Relief staging lot', lat: 34.900, lon: -43.500 },
     donors: [
-      mkDonor('d-gro-1', 'Corner Grocer Cooler', 29.742, -95.348, 8 * 60 + 30, 11 * 60, [
+      mkDonor('d-gro-1', 'Corner Grocer Cooler', 34.933, -43.484, 8 * 60 + 30, 11 * 60, [
         mkLot('l-yogurt', 'Yogurt tubs', 'dairy', 22, 70, 3, { allergens: ['dairy'], proteinG: 6, sugarG: 12 }),
         mkLot('l-deli', 'Deli meat packs', 'protein', 15, 50, 2.5, { tags: ['non-halal'], proteinG: 15, sodiumMg: 890 }),
       ]),
-      mkDonor('d-gro-2', 'Market on Fifth', 29.728, -95.370, 8 * 60 + 30, 11 * 60 + 30, [
+      mkDonor('d-gro-2', 'Market on Fifth', 34.901, -43.476, 8 * 60 + 30, 11 * 60 + 30, [
         mkLot('l-fish', 'Fish fillets on ice', 'protein', 19, 55, 3.5, { allergens: ['fish'], tags: ['halal'], proteinG: 17, sodiumMg: 210 }),
         mkLot('l-prepared-meals', 'Chilled meal boxes', 'prepared', 28, 60, 4, { tags: ['halal', 'meat'], proteinG: 13, sodiumMg: 610 }),
         mkLot('l-oj', 'Orange juice jugs', 'dairy', 16, 48, 5, { sugarG: 22 }),
       ]),
-      mkDonor('d-gro-3', 'Freezer Barn Annex', 29.750, -95.335, 8 * 60 + 45, 12 * 60, [
+      mkDonor('d-gro-3', 'Freezer Barn Annex', 34.888, -43.497, 8 * 60 + 45, 12 * 60, [
         mkLot('l-frozen-veg', 'Frozen vegetable sacks', 'produce', 40, 120, 26, { tcs: true, fiberG: 3 }),
         mkLot('l-bread-annex', 'Bread racks', 'bakery', 18, 72, 80, { allergens: ['gluten'] }),
         mkLot('l-rice-bags', 'Rice and lentil bags', 'dry', 45, 160, 2400, { tags: ['halal', 'vegetarian'], proteinG: 8 }),
       ]),
     ],
     pantries: [
-      mkPantry('p-shelter', 'Storm Shelter Kitchen', 29.746, -95.360, 8 * 60 + 30, 13 * 60, 140),
-      mkPantry('p-mutual', 'Mutual Aid Hub', 29.720, -95.382, 9 * 60, 14 * 60, 160),
+      mkPantry('p-shelter', 'Storm Shelter Kitchen', 34.917, -43.532, 8 * 60 + 30, 13 * 60, 140),
+      mkPantry('p-mutual', 'Mutual Aid Hub', 34.877, -43.533, 9 * 60, 14 * 60, 160),
     ],
     households: [
       mkHousehold('h-shelter-a', 'Shelter wing A', 8, []),
@@ -141,34 +141,34 @@ export const SCENARIOS = Object.freeze([
     startMin: 8 * 60,
     coldChainMaxMin: 180,
     vehicle: { capacityKg: 500, speedKmh: 30, serviceMin: 15 },
-    depot: { name: 'Regional food bank dock', lat: 29.760, lon: -95.370 },
+    depot: { name: 'Regional food bank dock', lat: 35.800, lon: -44.600 },
     donors: [
-      mkDonor('d-fb-frozen', 'Food Bank Freezer Row', 29.761, -95.371, 8 * 60, 12 * 60, [
+      mkDonor('d-fb-frozen', 'Food Bank Freezer Row', 35.782, -44.636, 8 * 60, 12 * 60, [
         mkLot('l-turkeys', 'Frozen turkeys', 'protein', 120, 160, 400, { tags: ['halal'], proteinG: 19, sodiumMg: 180 }),
         mkLot('l-ham', 'Smoked hams', 'protein', 60, 90, 300, { tags: ['non-halal'], proteinG: 16, sodiumMg: 980 }),
       ]),
-      mkDonor('d-fb-dairy', 'Food Bank Dairy Bay', 29.762, -95.368, 8 * 60, 12 * 60, [
+      mkDonor('d-fb-dairy', 'Food Bank Dairy Bay', 35.794, -44.560, 8 * 60, 12 * 60, [
         mkLot('l-milk-surge', 'Milk cases', 'dairy', 80, 240, 150, { allergens: ['dairy'], proteinG: 8 }),
         mkLot('l-butter', 'Butter and cream boxes', 'dairy', 24, 96, 200, { allergens: ['dairy'], proteinG: 1, sodiumMg: 90 }),
       ]),
-      mkDonor('d-gro-chain', 'Grocery Chain Donation', 29.755, -95.390, 8 * 60 + 30, 11 * 60 + 30, [
+      mkDonor('d-gro-chain', 'Grocery Chain Donation', 35.858, -44.602, 8 * 60 + 30, 11 * 60 + 30, [
         mkLot('l-stuffing', 'Stuffing and roll mix', 'dry', 55, 220, 3000, { allergens: ['gluten'] }),
         mkLot('l-cranberry', 'Canned cranberries', 'dry', 30, 120, 4000, { sugarG: 21 }),
         mkLot('l-sweet-pot', 'Sweet potato crates', 'produce', 48, 140, 170, { fiberG: 4 }),
       ]),
-      mkDonor('d-bakery-hol', 'Holiday Bakery Run', 29.770, -95.350, 8 * 60 + 30, 10 * 60 + 30, [
+      mkDonor('d-bakery-hol', 'Holiday Bakery Run', 35.787, -44.660, 8 * 60 + 30, 10 * 60 + 30, [
         mkLot('l-pies', 'Pumpkin pies', 'bakery', 26, 80, 30, { allergens: ['gluten', 'dairy', 'egg'], sugarG: 19 }),
         mkLot('l-rolls-hol', 'Roll sleeves', 'bakery', 15, 90, 60, { allergens: ['gluten'] }),
       ]),
-      mkDonor('d-garden-gle', 'Garden Gleaners Truck', 29.748, -95.342, 9 * 60, 12 * 60, [
+      mkDonor('d-garden-gle', 'Garden Gleaners Truck', 35.803, -44.568, 9 * 60, 12 * 60, [
         mkLot('l-greens-hol', 'Collard greens', 'produce', 22, 70, 50, { fiberG: 4 }),
         mkLot('l-squash', 'Winter squash', 'produce', 36, 90, 260, { fiberG: 3 }),
       ]),
     ],
     pantries: [
-      mkPantry('p-north-pan', 'Northside Pantry', 29.778, -95.360, 8 * 60 + 30, 15 * 60, 220),
-      mkPantry('p-river-pan', 'Riverbend Pantry', 29.740, -95.330, 8 * 60 + 30, 16 * 60, 180),
-      mkPantry('p-faith-pan', 'Interfaith Kitchen', 29.765, -95.400, 9 * 60, 14 * 60, 200),
+      mkPantry('p-north-pan', 'Northside Pantry', 35.822, -44.587, 8 * 60 + 30, 15 * 60, 220),
+      mkPantry('p-river-pan', 'Riverbend Pantry', 35.762, -44.566, 8 * 60 + 30, 16 * 60, 180),
+      mkPantry('p-faith-pan', 'Interfaith Kitchen', 35.761, -44.559, 9 * 60, 14 * 60, 200),
     ],
     households: [
       mkHousehold('h-hol-1', 'Vale household', 6, []),
